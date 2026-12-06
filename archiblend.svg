@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" fill="none">
+  <rect width="520" height="380" fill="#faf8f5"/>
+  <g stroke="#e5e0d5" stroke-width="1">
+    <path d="M0 60H520M0 120H520M0 180H520M0 240H520M0 300H520"/>
+    <path d="M80 0V380M160 0V380M240 0V380M320 0V380M400 0V380M480 0V380"/>
+  </g>
+  <!-- Architectural Floor Plan with Curved Wall -->
+  <path d="M90 290 V110 H260 C340 110 410 170 410 250 V290 H90 Z" stroke="#3d4f43" stroke-width="4" fill="#ece8e0" fill-opacity="0.6"/>
+  <!-- Interior Partition -->
+  <line x1="230" y1="110" x2="230" y2="290" stroke="#3d4f43" stroke-width="3"/>
+  <!-- Door Swing -->
+  <path d="M230 220 H275 A45 45 0 0 0 230 175" stroke="#66625a" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <!-- Dimension Line -->
+  <line x1="90" y1="320" x2="410" y2="320" stroke="#66625a" stroke-width="1.5"/>
+  <text x="250" y="340" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#66625a">Curved Wall &amp; Parametric Layout</text>
+</svg>
